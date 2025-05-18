@@ -1,0 +1,8 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="11.9998" cy="12" r="8.30986" stroke="black" stroke-width="2"/>
+<path d="M12 21.9999L12 18.4285" stroke="black" stroke-width="2" stroke-linecap="square"/>
+<path d="M12 5.57143L12 2" stroke="black" stroke-width="2" stroke-linecap="square"/>
+<path d="M5.57143 12L2 12" stroke="black" stroke-width="2" stroke-linecap="square"/>
+<path d="M22.0001 12L18.4287 12" stroke="black" stroke-width="2" stroke-linecap="square"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M6.45459 11C6.86834 8.69007 8.69002 6.86837 10.9999 6.45459V6.64787V11H6.45459ZM6.45462 13C6.86842 15.3098 8.69007 17.1315 10.9999 17.5452V13H6.45462ZM12.9999 13V17.5452C15.3098 17.1315 17.1314 15.3098 17.5452 13H12.9999ZM17.5453 11C17.1315 8.69007 15.3098 6.86838 12.9999 6.45459V6.64787V11H17.5453Z" fill="black"/>
+</svg>
