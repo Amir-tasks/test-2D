@@ -1,0 +1,25 @@
+#!/usr/bin/make -f
+
+PROJECT = p103
+
+%:
+	dh $@
+
+override_dh_shlibdeps:
+	dh_shlibdeps --dpkg-shlibdeps-params=--ignore-missing-info
+
+override_dh_auto_install:
+	mkdir -p debian/$(PROJECT)/usr/bin
+	cp -v obj-$(DEB_HOST_GNU_TYPE)/$(PROJECT) debian/$(PROJECT)/usr/bin/
+
+	mkdir -p debian/$(PROJECT)/usr/share/icons/amf/
+	mkdir -p debian/$(PROJECT)/usr/share/applications
+	cp -v debian/$(PROJECT).desktop debian/$(PROJECT)/usr/share/applications/
+	cp -v debian/$(PROJECT).png debian/$(PROJECT)/usr/share/icons/amf/
+
+	mkdir -p debian/$(PROJECT)/usr/share/amf/pcbi/p10x/$(PROJECT)/
+	cp -v doc/* debian/$(PROJECT)/usr/share/amf/pcbi/p10x/$(PROJECT)/
+
+	mkdir -p debian/$(PROJECT)/usr/share/fonts/textimg/
+	cp pcbi/Font/Vazirmatn-Regular.ttf debian/$(PROJECT)/usr/share/fonts/textimg/
+	cp pcbi/textimg.py debian/$(PROJECT)/usr/bin/textimg.py

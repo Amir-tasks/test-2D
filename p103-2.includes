@@ -1,0 +1,12 @@
+.
+Hardware
+pcbi
+pcbi/Core
+pcbi/Database
+pcbi/Database/Repositories
+pcbi/Hardware
+pcbi/Provider
+pcbi/Request
+pcbi/System
+pcbi/Threads
+Request

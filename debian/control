@@ -1,0 +1,43 @@
+Source: p103
+Section: utils
+Priority: optional
+Maintainer: Arman Moj Fanavar <admin@armanmoj.com>
+Build-Depends: cmake,
+               debhelper-compat (= 12),
+               libboost-program-options-dev,
+               libcurl4-openssl-dev,
+               libfmt-dev,
+               libjsoncpp-dev,
+               libopencv-dev,
+               libpqxx-dev,
+               libqt5quick5,
+               postgresql-server-dev-14,
+               pylon (>= 6.3.0),
+               qtbase5-dev,
+               qtdeclarative5-dev,
+               qtquickcontrols2-5-dev
+Standards-Version: 4.5.0
+Homepage: https://armanmoj.com
+
+Package: p103
+Architecture: any
+Multi-Arch: foreign
+Depends: ccu (>= 2.0.0),
+         gcu (>= 2.0.0),
+         keyboard-listener (>= 2.0.0),
+         postgresql,
+         pylon (>= 6.3.0),
+         python3-pil,
+         qml-module-qt-labs-folderlistmodel,
+         qml-module-qtcharts,
+         qml-module-qtgraphicaleffects,
+         qml-module-qtquick-controls,
+         qml-module-qtquick-controls2,
+         qml-module-qtquick-dialogs,
+         qml-module-qtquick-layouts,
+         qml-module-qtquick-shapes,
+         qtcreator,
+         ${misc:Depends},
+         ${shlibs:Depends}
+Description: PCB Inspection 103
+ Arman Moj Fanavar P103 Package

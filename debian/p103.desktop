@@ -1,0 +1,12 @@
+[Desktop Entry]
+
+Name=PCBI - P103
+Comment=PCB Inspection P103
+Icon=/usr/share/icons/amf/p103.png
+
+Path=/usr/bin/
+Exec=p103
+
+Type=Application
+Version=1.0
+Terminal=false

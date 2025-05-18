@@ -1,0 +1,14 @@
+Description: change DEBUG_MODE to false
+Author: Arman Moj Fanavar <admin@armanmoj.com>
+
+--- a/config.h
++++ b/config.h
+@@ -12,7 +12,7 @@
+ //#define DEBUG_MSGROUTER
+ //#define DEBUG_IMAGEPROCESSING
+ #define DEBUG_DATABASE
+-#define DEBUG_MODE true
++#define DEBUG_MODE false
+ #define PNAME "P103"
+ #define CNAME "PCBI"
+ #define LOGS_PATH "/var/log/amf"
